@@ -1,0 +1,19 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Generated outputs & Word report (hanya source code di repo)
+output_grafik/
+*.docx
+~$*.docx
+*.pdf
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

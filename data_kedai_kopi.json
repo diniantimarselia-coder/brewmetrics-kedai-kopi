@@ -1,0 +1,252 @@
+{
+  "nama_kedai": "Kedai Kopi Nusantara",
+  "menu_aktif": "Cappuccino",
+  "stok_susu": 25000.0,
+  "stok_kopi": 30000.0,
+  "stok_sirup": 4000.0,
+  "periode_hari": 30,
+  "n_pias": 30,
+  "tol": 1e-06,
+  "menus": {
+    "Kopi Susu Gula Aren": {
+      "hpp_rp": 8500,
+      "biaya_tetap_rp": 450000,
+      "harga_target_rp": 21500,
+      "x0_rp": 18000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 14000,
+          "Penjualan Harian (Gelas)": 168.0
+        },
+        {
+          "Harga Jual (Rp)": 16000,
+          "Penjualan Harian (Gelas)": 155.0
+        },
+        {
+          "Harga Jual (Rp)": 18000,
+          "Penjualan Harian (Gelas)": 143.0
+        },
+        {
+          "Harga Jual (Rp)": 20000,
+          "Penjualan Harian (Gelas)": 124.0
+        },
+        {
+          "Harga Jual (Rp)": 22000,
+          "Penjualan Harian (Gelas)": 109.0
+        },
+        {
+          "Harga Jual (Rp)": 24000,
+          "Penjualan Harian (Gelas)": 87.0
+        },
+        {
+          "Harga Jual (Rp)": 26000,
+          "Penjualan Harian (Gelas)": 67.0
+        },
+        {
+          "Harga Jual (Rp)": 28000,
+          "Penjualan Harian (Gelas)": 43.0
+        }
+      ]
+    },
+    "Americano": {
+      "hpp_rp": 5500,
+      "biaya_tetap_rp": 350000,
+      "harga_target_rp": 17000,
+      "x0_rp": 16000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 11000,
+          "Penjualan Harian (Gelas)": 152.0
+        },
+        {
+          "Harga Jual (Rp)": 13000,
+          "Penjualan Harian (Gelas)": 141.0
+        },
+        {
+          "Harga Jual (Rp)": 15000,
+          "Penjualan Harian (Gelas)": 129.0
+        },
+        {
+          "Harga Jual (Rp)": 17000,
+          "Penjualan Harian (Gelas)": 115.0
+        },
+        {
+          "Harga Jual (Rp)": 19000,
+          "Penjualan Harian (Gelas)": 99.0
+        },
+        {
+          "Harga Jual (Rp)": 21000,
+          "Penjualan Harian (Gelas)": 81.0
+        },
+        {
+          "Harga Jual (Rp)": 23000,
+          "Penjualan Harian (Gelas)": 61.0
+        },
+        {
+          "Harga Jual (Rp)": 25000,
+          "Penjualan Harian (Gelas)": 39.0
+        }
+      ]
+    },
+    "Caramel Latte": {
+      "hpp_rp": 11000,
+      "biaya_tetap_rp": 480000,
+      "harga_target_rp": 26000,
+      "x0_rp": 24000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 18000,
+          "Penjualan Harian (Gelas)": 135.0
+        },
+        {
+          "Harga Jual (Rp)": 20000,
+          "Penjualan Harian (Gelas)": 124.0
+        },
+        {
+          "Harga Jual (Rp)": 22000,
+          "Penjualan Harian (Gelas)": 112.0
+        },
+        {
+          "Harga Jual (Rp)": 24000,
+          "Penjualan Harian (Gelas)": 98.0
+        },
+        {
+          "Harga Jual (Rp)": 26000,
+          "Penjualan Harian (Gelas)": 83.0
+        },
+        {
+          "Harga Jual (Rp)": 28000,
+          "Penjualan Harian (Gelas)": 66.0
+        },
+        {
+          "Harga Jual (Rp)": 30000,
+          "Penjualan Harian (Gelas)": 48.0
+        },
+        {
+          "Harga Jual (Rp)": 32000,
+          "Penjualan Harian (Gelas)": 29.0
+        }
+      ]
+    },
+    "Matcha Latte": {
+      "hpp_rp": 10500,
+      "biaya_tetap_rp": 440000,
+      "harga_target_rp": 25000,
+      "x0_rp": 23000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 17000,
+          "Penjualan Harian (Gelas)": 128.0
+        },
+        {
+          "Harga Jual (Rp)": 19000,
+          "Penjualan Harian (Gelas)": 118.0
+        },
+        {
+          "Harga Jual (Rp)": 21000,
+          "Penjualan Harian (Gelas)": 106.0
+        },
+        {
+          "Harga Jual (Rp)": 23000,
+          "Penjualan Harian (Gelas)": 93.0
+        },
+        {
+          "Harga Jual (Rp)": 25000,
+          "Penjualan Harian (Gelas)": 78.0
+        },
+        {
+          "Harga Jual (Rp)": 27000,
+          "Penjualan Harian (Gelas)": 61.0
+        },
+        {
+          "Harga Jual (Rp)": 29000,
+          "Penjualan Harian (Gelas)": 43.0
+        },
+        {
+          "Harga Jual (Rp)": 31000,
+          "Penjualan Harian (Gelas)": 24.0
+        }
+      ]
+    },
+    "Cappuccino": {
+      "hpp_rp": 9000,
+      "biaya_tetap_rp": 420000,
+      "harga_target_rp": 23000,
+      "x0_rp": 21000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 15000,
+          "Penjualan Harian (Gelas)": 146.0
+        },
+        {
+          "Harga Jual (Rp)": 17000,
+          "Penjualan Harian (Gelas)": 135.0
+        },
+        {
+          "Harga Jual (Rp)": 19000,
+          "Penjualan Harian (Gelas)": 123.0
+        },
+        {
+          "Harga Jual (Rp)": 21000,
+          "Penjualan Harian (Gelas)": 109.0
+        },
+        {
+          "Harga Jual (Rp)": 23000,
+          "Penjualan Harian (Gelas)": 94.0
+        },
+        {
+          "Harga Jual (Rp)": 25000,
+          "Penjualan Harian (Gelas)": 76.0
+        },
+        {
+          "Harga Jual (Rp)": 27000,
+          "Penjualan Harian (Gelas)": 57.0
+        },
+        {
+          "Harga Jual (Rp)": 29000,
+          "Penjualan Harian (Gelas)": 36.0
+        }
+      ]
+    },
+    "Cold Brew Vanilla": {
+      "hpp_rp": 11500,
+      "biaya_tetap_rp": 480000,
+      "harga_target_rp": 26000,
+      "x0_rp": 22000,
+      "data": [
+        {
+          "Harga Jual (Rp)": 16000,
+          "Penjualan Harian (Gelas)": 132.0
+        },
+        {
+          "Harga Jual (Rp)": 18000,
+          "Penjualan Harian (Gelas)": 122.0
+        },
+        {
+          "Harga Jual (Rp)": 20000,
+          "Penjualan Harian (Gelas)": 110.0
+        },
+        {
+          "Harga Jual (Rp)": 22000,
+          "Penjualan Harian (Gelas)": 97.0
+        },
+        {
+          "Harga Jual (Rp)": 24000,
+          "Penjualan Harian (Gelas)": 82.0
+        },
+        {
+          "Harga Jual (Rp)": 26000,
+          "Penjualan Harian (Gelas)": 65.0
+        },
+        {
+          "Harga Jual (Rp)": 28000,
+          "Penjualan Harian (Gelas)": 47.0
+        },
+        {
+          "Harga Jual (Rp)": 30000,
+          "Penjualan Harian (Gelas)": 28.0
+        }
+      ]
+    }
+  }
+}
