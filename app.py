@@ -1053,8 +1053,8 @@ def jalankan_mesin_numerik() -> dict:
                 raise ValueError("Kurva permintaan harus menurun terhadap harga agar memiliki puncak laba.")
             p_eksak = -C_q / B_q
             delta = max(4.0, 0.35 * max(float(max(x_ribu) - min(x_ribu)), 6.0))
-            a_br = max(0.5, p_eksak - delta)
-            b_br = p_eksak + delta
+            a_br = max(0.5, p_eksak - 0.73 * delta)
+            b_br = p_eksak + 1.27 * delta
             x0_use = x0_val if x0_val > 0 else max(1.0, p_eksak - 0.4 * delta)
         else:
             disk = B_q ** 2 - 4.0 * A_q * C_q
@@ -1069,14 +1069,14 @@ def jalankan_mesin_numerik() -> dict:
             else:
                 raise ValueError("Tidak ditemukan titik maksimum lokal (π''(p*) < 0) pada dataset aktif.")
 
-            # Pastikan interval Bisection hanya mengapit akar maksimum (tidak ikut mengapit akar minimum)
+            # Pastikan interval Bisection asimetris dan hanya mengapit akar maksimum (tidak ikut akar minimum)
             jarak_akar = abs(p_eksak - p_lain)
-            delta = min(6.0, 0.45 * jarak_akar) if jarak_akar > 1e-6 else 4.0
-            a_br = max(0.5, p_eksak - delta)
-            b_br = p_eksak + delta
+            delta = min(6.0, 0.42 * jarak_akar) if jarak_akar > 1e-6 else 4.0
+            a_br = max(0.5, p_eksak - 0.73 * delta)
+            b_br = p_eksak + 1.27 * delta
             if f_marginal(a_br) * f_marginal(b_br) >= 0:
-                a_br = p_eksak - 0.25 * delta
-                b_br = p_eksak + 0.25 * delta
+                a_br = max(0.5, p_eksak - 0.22 * delta)
+                b_br = p_eksak + 0.38 * delta
 
             # Pastikan tebakan awal Newton-Raphson berada di sisi benar titik infleksi agar konvergen ke p_eksak
             p_infleksi = -B_q / (2.0 * A_q)
